@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Send, Mail, ChevronDown } from 'lucide-react';
+import { SuccessPlaceholder } from './SuccessPlaceholder';
 
 export const ContactsPage: React.FC = () => {
   useEffect(() => {
@@ -7,6 +8,7 @@ export const ContactsPage: React.FC = () => {
   }, []);
 
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [isSubmitted, setIsSubmitted] = useState(false);
 
   const toggleFaq = (index: number) => {
     setOpenFaq(openFaq === index ? null : index);
@@ -86,64 +88,73 @@ export const ContactsPage: React.FC = () => {
             </div>
 
             {/* Right Column: Contact Form */}
-            <div className="bg-white/70 backdrop-blur-xl border border-slate-200 rounded-3xl p-8 shadow-xl">
-              <h2 className="text-2xl font-bold text-slate-900 mb-6">Отправьте нам сообщение</h2>
-              <form onSubmit={(e) => e.preventDefault()} className="space-y-5">
-                <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1">Имя</label>
-                  <input 
-                    type="text" 
-                    id="name" 
-                    className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400"
-                    placeholder="Ваше имя"
-                  />
-                </div>
-                
-                <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-1">Email</label>
-                  <input 
-                    type="email" 
-                    id="email" 
-                    className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400"
-                    placeholder="ваш@email.com"
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="subject" className="block text-sm font-medium text-slate-700 mb-1">Тема</label>
-                  <div className="relative">
-                    <select 
-                      id="subject" 
-                      className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 appearance-none"
-                    >
-                      <option value="partner">Найти партнера</option>
-                      <option value="sponsorship">Спонсорство</option>
-                      <option value="university">Сотрудничество с университетом/студсоветом</option>
-                      <option value="support">Техническая поддержка</option>
-                    </select>
-                    <div className="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-slate-500">
-                      <ChevronDown size={18} />
+            <div className="bg-white/70 backdrop-blur-xl border border-slate-200 rounded-3xl p-8 shadow-xl min-h-[500px] flex flex-col justify-center">
+              {isSubmitted ? (
+                <SuccessPlaceholder />
+              ) : (
+                <>
+                  <h2 className="text-2xl font-bold text-slate-900 mb-6">Отправьте нам сообщение</h2>
+                  <form onSubmit={(e) => { e.preventDefault(); setIsSubmitted(true); }} className="space-y-5">
+                    <div>
+                      <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1">Имя</label>
+                      <input 
+                        type="text" 
+                        id="name" 
+                        required
+                        className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400"
+                        placeholder="Ваше имя"
+                      />
                     </div>
-                  </div>
-                </div>
+                    
+                    <div>
+                      <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                      <input 
+                        type="email" 
+                        id="email" 
+                        required
+                        className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400"
+                        placeholder="ваш@email.com"
+                      />
+                    </div>
 
-                <div>
-                  <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-1">Сообщение</label>
-                  <textarea 
-                    id="message" 
-                    rows={4}
-                    className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400 resize-none"
-                    placeholder="Чем мы можем вам помочь?"
-                  ></textarea>
-                </div>
+                    <div>
+                      <label htmlFor="subject" className="block text-sm font-medium text-slate-700 mb-1">Тема</label>
+                      <div className="relative">
+                        <select 
+                          id="subject" 
+                          className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 appearance-none"
+                        >
+                          <option value="partner">Найти партнера</option>
+                          <option value="sponsorship">Спонсорство</option>
+                          <option value="university">Сотрудничество с университетом/студсоветом</option>
+                          <option value="support">Техническая поддержка</option>
+                        </select>
+                        <div className="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-slate-500">
+                          <ChevronDown size={18} />
+                        </div>
+                      </div>
+                    </div>
 
-                <button 
-                  type="submit"
-                  className="w-full py-4 bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-white font-semibold rounded-xl transition-all duration-300 shadow-[0_0_20px_rgba(20,184,166,0.2)] hover:shadow-[0_0_30px_rgba(20,184,166,0.4)] transform hover:-translate-y-0.5"
-                >
-                  Отправить сообщение
-                </button>
-              </form>
+                    <div>
+                      <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-1">Сообщение</label>
+                      <textarea 
+                        id="message" 
+                        rows={4}
+                        required
+                        className="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all text-slate-900 placeholder-slate-400 resize-none"
+                        placeholder="Чем мы можем вам помочь?"
+                      ></textarea>
+                    </div>
+
+                    <button 
+                      type="submit"
+                      className="w-full py-4 bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-white font-semibold rounded-xl transition-all duration-300 shadow-[0_0_20px_rgba(20,184,166,0.2)] hover:shadow-[0_0_30px_rgba(20,184,166,0.4)] transform hover:-translate-y-0.5"
+                    >
+                      Отправить сообщение
+                    </button>
+                  </form>
+                </>
+              )}
             </div>
 
           </div>

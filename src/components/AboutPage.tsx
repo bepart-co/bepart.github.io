@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { BrainCircuit, ShieldCheck, Clock, Linkedin, Github, Send } from 'lucide-react';
+import { Target, LayoutDashboard, Zap, Linkedin, Github, Send } from 'lucide-react';
 
 export const AboutPage: React.FC = () => {
   useEffect(() => {
@@ -33,24 +33,24 @@ export const AboutPage: React.FC = () => {
               {/* Founder 1 */}
               <div className="bg-white/70 backdrop-blur-lg border border-slate-200 rounded-3xl p-8 shadow-xl flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
                 <div className="w-32 h-32 rounded-full bg-slate-200 mb-6 overflow-hidden border-4 border-white shadow-sm">
-                  <img src="https://picsum.photos/seed/founder1/200/200" alt="Founder 1" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                  <img src="https://picsum.photos/seed/founder1/200/200" alt="Фёдор Козин" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-1">[Имя основателя]</h3>
-                <p className="text-teal-600 font-medium mb-4">[Сооснователь / Технический и ИИ-лид]</p>
+                <h3 className="text-2xl font-bold text-slate-900 mb-1">Фёдор Козин</h3>
+                <p className="text-teal-600 font-medium mb-4">Сооснователь / Product & Tech Lead</p>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Объединяет глубокую техническую экспертизу в области ИИ и разработки ПО с 1.5 годами практического опыта организации масштабных студенческих мероприятий. Стремится решить те самые логистические кошмары, с которыми мы сталкивались ежедневно.
+                  Отвечает за разработку продукта и техническую архитектуру платформы. Имеет опыт более 2 лет в организации мероприятий, что позволяет глубоко понимать потребности пользователей и выстраивать продукт вокруг реальных задач рынка. Сочетает техническую экспертизу с практическим опытом в ивент-индустрии.
                 </p>
               </div>
 
               {/* Founder 2 */}
               <div className="bg-white/70 backdrop-blur-lg border border-slate-200 rounded-3xl p-8 shadow-xl flex flex-col items-center text-center hover:shadow-2xl transition-shadow duration-300">
                 <div className="w-32 h-32 rounded-full bg-slate-200 mb-6 overflow-hidden border-4 border-white shadow-sm">
-                  <img src="https://picsum.photos/seed/founder2/200/200" alt="Founder 2" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                  <img src="https://picsum.photos/seed/founder2/200/200" alt="Максим Комарицких" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 mb-1">[Имя основателя]</h3>
-                <p className="text-teal-600 font-medium mb-4">[Сооснователь / Продукт и Операции]</p>
+                <h3 className="text-2xl font-bold text-slate-900 mb-1">Максим Комарицких</h3>
+                <p className="text-teal-600 font-medium mb-4">Сооснователь / Partnerships & Growth Lead</p>
                 <p className="text-slate-600 leading-relaxed mb-6">
-                  Обладает сильным бэкграундом в кибербезопасности и управлении продуктами, в сочетании с 1.5 годами навигации в хаотичном ландшафте спонсорства студенческих мероприятий и координации подрядчиков.
+                  Отвечает за развитие платформы, партнёрства и внешние коммуникации. Более 2 лет опыта в организации мероприятий и работе с брендами: выстраивание сотрудничества, переговоры и привлечение партнёров. Имеет подтверждённый опыт привлечения партнёрских интеграций на сумму свыше 1 млн ₽.
                 </p>
               </div>
 
@@ -66,13 +66,13 @@ export const AboutPage: React.FC = () => {
               </h2>
               <div className="space-y-6 text-lg text-slate-700 leading-relaxed">
                 <p>
-                  BEPART не был просто случайной идеей; он родился из реальных, практических болевых точек. Мы воочию увидели, насколько фрагментированным и неэффективным стал процесс организации мероприятий.
+                  Мы создали Bepart, потому что сами столкнулись с проблемой поиска партнёров и спонсоров для мероприятий. Этот процесс оказался хаотичным: десятки холодных сообщений, отсутствие прозрачности и много упущенных возможностей. Мы поняли, что рынку не хватает удобного инструмента, который системно соединяет бренды и организаторов.
                 </p>
                 <p>
-                  После 1.5 лет практического опыта организации студенческих мероприятий, борьбы с постоянным хаосом координации людей, поиска надежных спонсоров и управления логистикой, абсолютная необходимость в лучшем инструменте стала очевидной. Бесконечные таблицы, письма без ответа и суета в последнюю минуту лишали радости создания незабываемых впечатлений.
+                  Bepart — это попытка переосмыслить, как строятся партнёрства в ивент-индустрии. Мы объединяем организаторов и компании на одной платформе, помогая им находить друг друга быстрее и точнее. С помощью технологий и умного подбора мы делаем процесс поиска партнёров более эффективным и предсказуемым.
                 </p>
                 <p>
-                  Мы создали BEPART, чтобы изменить это. Платформа заменяет ручной, разочаровывающий поиск умным алгоритмом ИИ-мэтчинга для автоматизации рутины. Мы связываем нужных людей в нужное время, позволяя профессионалам event-индустрии сосредоточиться на том, что они делают лучше всего: создании невероятных мероприятий.
+                  Наша цель — создать экосистему, в которой сотрудничество становится простым и доступным, а каждое событие получает больше возможностей для роста. Мы верим, что сильные партнёрства — это ключ к развитию брендов и индустрии в целом.
                 </p>
               </div>
             </div>
@@ -86,33 +86,33 @@ export const AboutPage: React.FC = () => {
               {/* Card 1 */}
               <div className="bg-white/70 backdrop-blur-lg border border-slate-200 rounded-2xl p-8 hover:bg-white shadow-md hover:shadow-lg transition-all duration-300 group">
                 <div className="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <BrainCircuit className="text-teal-500" size={28} strokeWidth={1.5} />
+                  <Target className="text-teal-500" size={28} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-xl font-semibold text-slate-900 mb-4">Умный ИИ-мэтчинг</h3>
+                <h3 className="text-xl font-semibold text-slate-900 mb-4">Умный AI-мэтчинг</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Наш алгоритм берет на себя тяжелую работу по поиску именно тех людей, которые вам нужны. Перестаньте искать вслепую и позвольте нашей интеллектуальной системе найти идеальных спонсоров, подрядчиков и партнеров для ваших конкретных нужд.
+                  Мы анализируем цели, аудиторию и формат мероприятий, чтобы находить действительно релевантных партнёров. Вместо случайных откликов вы получаете точные совпадения с высоким шансом на сотрудничество. Это значит меньше игнора и больше реальных сделок.
                 </p>
               </div>
 
               {/* Card 2 */}
               <div className="bg-white/70 backdrop-blur-lg border border-slate-200 rounded-2xl p-8 hover:bg-white shadow-md hover:shadow-lg transition-all duration-300 group">
                 <div className="w-14 h-14 bg-cyan-50 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <ShieldCheck className="text-cyan-500" size={28} strokeWidth={1.5} />
+                  <LayoutDashboard className="text-cyan-500" size={28} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-xl font-semibold text-slate-900 mb-4">Безопасность и доверие</h3>
+                <h3 className="text-xl font-semibold text-slate-900 mb-4">Всё в одном месте</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Мы уделяем приоритетное внимание защите ваших данных и обеспечиваем безопасную среду для прозрачных профессиональных взаимодействий. Каждая связь строится на фундаменте проверенного доверия.
+                  Больше не нужно разрываться между таблицами, почтой и мессенджерами. Поиск, коммуникация и управление партнёрствами происходят внутри одной платформы. Это упрощает процесс и даёт полный контроль на каждом этапе.
                 </p>
               </div>
 
               {/* Card 3 */}
               <div className="bg-white/70 backdrop-blur-lg border border-slate-200 rounded-2xl p-8 hover:bg-white shadow-md hover:shadow-lg transition-all duration-300 group">
                 <div className="w-14 h-14 bg-teal-50 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                  <Clock className="text-teal-500" size={28} strokeWidth={1.5} />
+                  <Zap className="text-teal-500" size={28} strokeWidth={1.5} />
                 </div>
-                <h3 className="text-xl font-semibold text-slate-900 mb-4">Экономия времени</h3>
+                <h3 className="text-xl font-semibold text-slate-900 mb-4">Экономия времени и ресурсов</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  Сосредоточьтесь на устранении хаоса и ускорении процесса организации. Мы оптимизируем коммуникацию и логистику, чтобы вы могли запускаться быстрее и с меньшим стрессом.
+                  Мы автоматизируем рутинные задачи и сокращаем количество ручной работы. Ваша команда тратит меньше времени на поиск и переговоры, сосредотачиваясь на самом мероприятии. В результате — быстрее запуск и больше возможностей для роста.
                 </p>
               </div>
 

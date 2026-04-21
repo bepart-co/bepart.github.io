@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { X, Mail, Lock, User, Briefcase } from 'lucide-react';
+import { SuccessPlaceholder } from './SuccessPlaceholder';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -9,12 +10,16 @@ interface AuthModalProps {
 
 export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
   const [activeTab, setActiveTab] = useState<'signin' | 'signup'>('signin');
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [role, setRole] = useState<'organizer' | 'partner'>('organizer');
 
   // Prevent scrolling when modal is open
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = 'hidden';
       setActiveTab('signin');
+      setIsSubmitted(false);
+      setRole('organizer');
     } else {
       document.body.style.overflow = 'unset';
     }
@@ -27,8 +32,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Mock successful login/registration
-    onClose();
+    setIsSubmitted(true);
   };
 
   const modalContent = (
@@ -50,7 +54,10 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
           <X size={20} />
         </button>
 
-        <div className="p-8">
+        {isSubmitted ? (
+          <SuccessPlaceholder onClose={onClose} />
+        ) : (
+          <div className="p-8">
           {/* Header & Tabs */}
           <div className="text-center mb-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6">Добро пожаловать в BEPART</h2>
@@ -138,20 +145,33 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             {activeTab === 'signup' && (
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">Я...</label>
-                <div className="grid grid-cols-2 gap-3">
-                  <label className="relative flex cursor-pointer rounded-xl border border-gray-200 bg-white/50 p-4 shadow-sm focus:outline-none hover:border-teal-500 has-[:checked]:border-teal-500 has-[:checked]:ring-1 has-[:checked]:ring-teal-500 transition-all">
-                    <input type="radio" name="role" value="organizer" className="sr-only" defaultChecked />
-                    <span className="flex flex-col text-center w-full">
-                      <span className="block text-sm font-medium text-gray-900">Я организатор мероприятий</span>
-                    </span>
-                  </label>
-                  <label className="relative flex cursor-pointer rounded-xl border border-gray-200 bg-white/50 p-4 shadow-sm focus:outline-none hover:border-teal-500 has-[:checked]:border-teal-500 has-[:checked]:ring-1 has-[:checked]:ring-teal-500 transition-all">
-                    <input type="radio" name="role" value="partner" className="sr-only" />
-                    <span className="flex flex-col text-center w-full">
-                      <span className="block text-sm font-medium text-gray-900">Я партнер / спонсор</span>
-                    </span>
-                  </label>
+                <div className="relative flex w-full p-1 bg-gray-100/80 rounded-full h-12">
+                  <div 
+                    className={`absolute inset-y-1 left-1 w-[calc(50%-0.25rem)] bg-teal-500 rounded-full transition-transform duration-300 ease-in-out shadow-sm ${
+                      role === 'partner' ? 'translate-x-full' : 'translate-x-0'
+                    }`}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setRole('organizer')}
+                    className={`relative z-10 flex-1 flex items-center justify-center text-sm font-semibold rounded-full transition-colors duration-300 ${
+                      role === 'organizer' ? 'text-white' : 'text-gray-600 hover:text-gray-900'
+                    }`}
+                  >
+                    Организатор
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setRole('partner')}
+                    className={`relative z-10 flex-1 flex items-center justify-center text-sm font-semibold rounded-full transition-colors duration-300 ${
+                      role === 'partner' ? 'text-white' : 'text-gray-600 hover:text-gray-900'
+                    }`}
+                  >
+                    Партнер
+                  </button>
                 </div>
+                {/* Hidden input to ensure role is submitted with the form if needed */}
+                <input type="hidden" name="role" value={role} />
               </div>
             )}
 
@@ -168,6 +188,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             Продолжая, вы соглашаетесь с <a href="#" className="text-teal-600 hover:underline">Условиями использования</a> и <a href="#" className="text-teal-600 hover:underline">Политикой конфиденциальности</a> BEPART.
           </div>
         </div>
+        )}
       </div>
     </div>
   );
