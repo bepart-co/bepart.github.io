@@ -16,14 +16,14 @@ export const partnersData = [
     price: 45000,
     audienceSize: '50-5000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1555244162-803834f70033',
-      'https://i0.wp.com/images.unsplash.com/photo-1414235077428-338989a2e8c0',
-      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622',
-      'https://i0.wp.com/images.unsplash.com/photo-1504674900247-0877df9cc836',
-      'https://i0.wp.com/images.unsplash.com/photo-1547592180-85f173990554'
+      'https://i0.wp.com/images.unsplash.com/photo-1555244162-803834f70033?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1547592180-85f173990554?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1555244162-803834f70033',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1599305445671-ac291c95aaa9'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1555244162-803834f70033?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=800&q=80'
   },
   {
     id: 'p2',
@@ -42,14 +42,14 @@ export const partnersData = [
     price: 120000,
     audienceSize: '500-10000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1492684223066-81342ee5ff30',
-      'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b',
-      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678',
-      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3',
-      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819'
+      'https://i0.wp.com/images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1492684223066-81342ee5ff30',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80'
   },
   {
     id: 'p3',
@@ -68,14 +68,14 @@ export const partnersData = [
     price: 85000,
     audienceSize: '100-5000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978',
-      'https://i0.wp.com/images.unsplash.com/photo-1542744173-8e7e53415bb0',
-      'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0',
-      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754',
-      'https://i0.wp.com/images.unsplash.com/photo-1528605248644-14dd04022da1'
+      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1528605248644-14dd04022da1?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80'
   },
   {
     id: 'p4',
@@ -94,14 +94,14 @@ export const partnersData = [
     price: 60000,
     audienceSize: '50-1000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622',
-      'https://i0.wp.com/images.unsplash.com/photo-1464366400600-7168b8af9bc3',
-      'https://i0.wp.com/images.unsplash.com/photo-1519225421980-715cb0215aed',
-      'https://i0.wp.com/images.unsplash.com/photo-1519741497674-611481863552',
-      'https://i0.wp.com/images.unsplash.com/photo-1520854221256-17451cc331bf'
+      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80'
   },
   {
     id: 'p5',
@@ -120,14 +120,14 @@ export const partnersData = [
     price: 150000,
     audienceSize: '500-20000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3',
-      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819',
-      'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea',
-      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca',
-      'https://i0.wp.com/images.unsplash.com/photo-1429962714451-bb934ecdc4ec'
+      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b?w=800&q=80'
   },
   {
     id: 'p6',
@@ -146,14 +146,14 @@ export const partnersData = [
     price: 55000,
     audienceSize: '100-10000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1586528116311-ad8dd3c8310d',
-      'https://i0.wp.com/images.unsplash.com/photo-1566576912321-d58ddd7a6088',
-      'https://i0.wp.com/images.unsplash.com/photo-1580674285054-bed31e145f59',
-      'https://i0.wp.com/images.unsplash.com/photo-1519003722824-194d4455a60c',
-      'https://i0.wp.com/images.unsplash.com/photo-1501504905252-473c47e087f8'
+      'https://i0.wp.com/images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1580674285054-bed31e145f59?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1519003722824-194d4455a60c?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1586528116311-ad8dd3c8310d',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1587293852726-70cdb56c2866'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80'
   },
   {
     id: 'p7',
@@ -172,13 +172,13 @@ export const partnersData = [
     price: 200000,
     audienceSize: '500-2000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d',
-      'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c',
-      'https://i0.wp.com/images.unsplash.com/photo-1517048676732-d65bc937f952',
-      'https://i0.wp.com/images.unsplash.com/photo-1531482615713-2afd69097998'
+      'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80'
   },
   {
     id: 'p8',
@@ -197,13 +197,13 @@ export const partnersData = [
     price: 150000,
     audienceSize: '100-1000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1497366216548-37526070297c',
-      'https://i0.wp.com/images.unsplash.com/photo-1497366811353-6870744d04b2',
-      'https://i0.wp.com/images.unsplash.com/photo-1527192491265-7e15c55b1ed2',
-      'https://i0.wp.com/images.unsplash.com/photo-1431540015161-0bf868a2d407'
+      'https://i0.wp.com/images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1527192491265-7e15c55b1ed2?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1431540015161-0bf868a2d407?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1497366216548-37526070297c',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80'
   },
   {
     id: 'p9',
@@ -222,13 +222,13 @@ export const partnersData = [
     price: 30000,
     audienceSize: '1000-10000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1622543925917-763c34d1a86e',
-      'https://i0.wp.com/images.unsplash.com/photo-1556881286-fc6915169721',
-      'https://i0.wp.com/images.unsplash.com/photo-1603392872128-225bf4f8c449',
-      'https://i0.wp.com/images.unsplash.com/photo-1527661591475-527312dd65f5'
+      'https://i0.wp.com/images.unsplash.com/photo-1622543925917-763c34d1a86e?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1556881286-fc6915169721?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1603392872128-225bf4f8c449?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1527661591475-527312dd65f5?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1622543925917-763c34d1a86e',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1622543925917-763c34d1a86e?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80'
   },
   {
     id: 'p10',
@@ -247,13 +247,13 @@ export const partnersData = [
     price: 90000,
     audienceSize: '1000-50000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1501281668745-f7f5792203b4',
-      'https://i0.wp.com/images.unsplash.com/photo-1516450360452-9312f5e86fc7',
-      'https://i0.wp.com/images.unsplash.com/photo-1520095972714-909e91b05382',
-      'https://i0.wp.com/images.unsplash.com/photo-1429962714451-bb934ecdc4ec'
+      'https://i0.wp.com/images.unsplash.com/photo-1501281668745-f7f5792203b4?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1520095972714-909e91b05382?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1429962714451-bb934ecdc4ec?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1501281668745-f7f5792203b4',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1501281668745-f7f5792203b4?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b?w=800&q=80'
   }
 ];
 
@@ -275,14 +275,14 @@ export const eventsData = [
     price: 550000,
     audienceSize: '5000+',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678',
-      'https://i0.wp.com/images.unsplash.com/photo-1540575467063-178a50c2df87',
-      'https://i0.wp.com/images.unsplash.com/photo-1558403194-611308249627',
-      'https://i0.wp.com/images.unsplash.com/photo-1591115765373-5207764f72e7',
-      'https://i0.wp.com/images.unsplash.com/photo-1559223607-a43c990c692c'
+      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1558403194-611308249627?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1591115765373-5207764f72e7?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1559223607-a43c990c692c?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80'
   },
   {
     id: 'e2',
@@ -301,14 +301,14 @@ export const eventsData = [
     price: 25000,
     audienceSize: '50-100',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1544531586-fde5298cdd40',
-      'https://i0.wp.com/images.unsplash.com/photo-1531403009284-440f080d1e12',
-      'https://i0.wp.com/images.unsplash.com/photo-1517245386807-bb43f82c33c4',
-      'https://i0.wp.com/images.unsplash.com/photo-1515187029135-18ee286d815b',
-      'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c'
+      'https://i0.wp.com/images.unsplash.com/photo-1544531586-fde5298cdd40?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1531403009284-440f080d1e12?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1544531586-fde5298cdd40',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1544531586-fde5298cdd40?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80'
   },
   {
     id: 'e3',
@@ -327,14 +327,14 @@ export const eventsData = [
     price: 800000,
     audienceSize: '50000+',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1503376712341-0048236c931c',
-      'https://i0.wp.com/images.unsplash.com/photo-1511919884226-fd3cad34687c',
-      'https://i0.wp.com/images.unsplash.com/photo-1492144534655-ae79c964c9d7',
-      'https://i0.wp.com/images.unsplash.com/photo-1583121274602-3e2820c69888',
-      'https://i0.wp.com/images.unsplash.com/photo-1502877338535-766e1452684a'
+      'https://i0.wp.com/images.unsplash.com/photo-1503376712341-0048236c931c?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1502877338535-766e1452684a?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1503376712341-0048236c931c',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1503376712341-0048236c931c?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80'
   },
   {
     id: 'e4',
@@ -353,14 +353,14 @@ export const eventsData = [
     price: 1200000,
     audienceSize: '100000+',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea',
-      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca',
-      'https://i0.wp.com/images.unsplash.com/photo-1533174000255-1ec01c706d91',
-      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3',
-      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819'
+      'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1533174000255-1ec01c706d91?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b?w=800&q=80'
   },
   {
     id: 'e5',
@@ -379,14 +379,14 @@ export const eventsData = [
     price: 15000,
     audienceSize: '200-500',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754',
-      'https://i0.wp.com/images.unsplash.com/photo-1528605248644-14dd04022da1',
-      'https://i0.wp.com/images.unsplash.com/photo-1556761175-5973dc0f32e7',
-      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978',
-      'https://i0.wp.com/images.unsplash.com/photo-1542744173-8e7e53415bb0'
+      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1528605248644-14dd04022da1?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1599305445671-ac291c95aaa9'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=800&q=80'
   },
   {
     id: 'e6',
@@ -405,14 +405,14 @@ export const eventsData = [
     price: 350000,
     audienceSize: '30000+',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5',
-      'https://i0.wp.com/images.unsplash.com/photo-1530549387789-4c1017266635',
-      'https://i0.wp.com/images.unsplash.com/photo-1502224562085-639556652f33',
-      'https://i0.wp.com/images.unsplash.com/photo-1534438327276-14e5300c3a48',
-      'https://i0.wp.com/images.unsplash.com/photo-1517649763962-0c623066013b'
+      'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1502224562085-639556652f33?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1517649763962-0c623066013b?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1587293852726-70cdb56c2866'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80'
   },
   {
     id: 'e7',
@@ -431,13 +431,13 @@ export const eventsData = [
     price: 45000,
     audienceSize: '300-800',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d',
-      'https://i0.wp.com/images.unsplash.com/photo-1526304640581-d334cdbbf45e',
-      'https://i0.wp.com/images.unsplash.com/photo-1510915228340-29c85a43dcfe',
-      'https://i0.wp.com/images.unsplash.com/photo-1550751827-4bd374c3f58b'
+      'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1560179707-f14e90ef3623?w=800&q=80'
   },
   {
     id: 'e8',
@@ -456,13 +456,13 @@ export const eventsData = [
     price: 85000,
     audienceSize: '5000-15000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1523580494863-6f3031224c94',
-      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622',
-      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca',
-      'https://i0.wp.com/images.unsplash.com/photo-1506157786151-b8491531f063'
+      'https://i0.wp.com/images.unsplash.com/photo-1523580494863-6f3031224c94?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1540039155732-6761b54cbaca?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1506157786151-b8491531f063?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1523580494863-6f3031224c94',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1523580494863-6f3031224c94?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80'
   },
   {
     id: 'e9',
@@ -481,13 +481,13 @@ export const eventsData = [
     price: 25000,
     audienceSize: '1000-3000',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5',
-      'https://i0.wp.com/images.unsplash.com/photo-1530549387789-4c1017266635',
-      'https://i0.wp.com/images.unsplash.com/photo-1461896836934-ffe607ba8211',
-      'https://i0.wp.com/images.unsplash.com/photo-1502224562085-639556652f33'
+      'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1530549387789-4c1017266635?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1502224562085-639556652f33?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80'
   },
   {
     id: 'e10',
@@ -506,12 +506,12 @@ export const eventsData = [
     price: 400000,
     audienceSize: '500-1500',
     imageUrls: [
-      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754',
-      'https://i0.wp.com/images.unsplash.com/photo-1556761175-5973dc0f32e7',
-      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978',
-      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678'
+      'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80',
+      'https://i0.wp.com/images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80'
     ],
-    image: 'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754',
-    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b'
+    image: 'https://i0.wp.com/images.unsplash.com/photo-1515169067868-5387ec356754?w=800&q=80',
+    logo: 'https://i0.wp.com/images.unsplash.com/photo-1516280440502-65f67524650b?w=800&q=80'
   }
 ];
